@@ -5,8 +5,8 @@ go 1.26.0
 toolchain go1.27.3
 
 require (
-	github.com/elazarl/goproxy v1.9.2
-	github.com/modelcontextprotocol/go-sdk v1.8.0
+	github.com/elazarl/goproxy v1.9.4
+	github.com/modelcontextprotocol/go-sdk v1.9.0
 )
 
 require (
